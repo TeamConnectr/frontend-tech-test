@@ -5,7 +5,7 @@ This repo is a basic react app put together with [Vite](https://vitejs.dev/).
 At Connectr we use:
 
 - React
-- Styled components
+- Emotion (Styled Components)
 - Apollo
 - Formik
 - Playwright

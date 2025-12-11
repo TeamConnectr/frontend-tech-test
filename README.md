@@ -5,10 +5,10 @@ This repo is a basic react app put together with [Vite](https://vitejs.dev/).
 At Connectr we use:
 
 - React
-- Styled components
+- Emotion (but feel free to use whatever styling library or conventions you are more comfortable with)
 - Apollo
 - Formik
-- Cypress
+- Playwright
 
 Please see this as a potential starting point to your tech test solution but if you feel more more comfortable with another approach / tech stack use that instead. NextJs, Angular, Vue etc.
 You will be judged on the acceptance criteria not on the use of a particular framework / library.
@@ -24,7 +24,7 @@ or
 
 ## About us 👋
 
-Connectr, our onboarding platform, uses a combination of content, quiz-style self assessment and personalisation to help our clients find top talent and our users find great employers. We have big plans for Connectr and are currently building a new version with a shiny new front end. This test is designed to assess the skills we use everyday.
+Connectr, our candidate engagement platform, uses a combination of content, quiz-style self assessment and personalisation to help our clients find top talent and our users find great employers. We have big plans for Connectr and are constantly challenging ourselves and improving the product. This test is designed to assess the skills we use everyday.
 
 ## Goal 🏆
 
@@ -34,6 +34,11 @@ Build a React quiz/game application using the Star Wars API. The rules of the ga
 
 Spend as much time as is required to demonstrate a solution approach. Start with the most important requirements first. If you’re short on time, there will be an opportunity at the next stage of the process to talk us through
 how any missing requirements could be met.
+
+## AI Tools 🤖
+
+The use of AI is permitted, however, we encourage you to approach the test and interview process with confidence in your own abilities. Our interview process is designed to understand your problem-solving ability, communication skills, and unique experience.
+An over reliance on AI may not provide an accurate reflection of your skills, and could impact our assessment of your suitability for the role. Please be prepared to talk about your decision making process in regard to your solution. 
 
 ## Requirements (priority order) ✅
 
@@ -55,11 +60,11 @@ how any missing requirements could be met.
 
 - Cards played by either the user or computer should not have been played before.
 - On mobile devices the cards should stack. On tablet devices the cards should be displayed side by side. When the screen width grows very large a margin should appear either side so that the boxes don’t keep getting larger.
-- If there is any information that you feel is missing from the story then please make sensible decisions (for example, size of ‘mobile’, design of ‘highlighted’). Use your judgement on look and feel but it should be easy to use.
+- If there is any information that you feel is missing from the story then please make sensible decisions (for example, game play logic, size of ‘mobile’, design of ‘highlighted’). Use your judgement on look and feel but it should be easy to use. The design below is a starting point, please add to it to account for accessibility and the requirements of the app where you see fit.
 
 https://www.figma.com/file/iscOPEeJBZsdG9qUGOaLxf/Connectr-Tech-Test?node-id=0%3A1
 
-This design is a starting point, please add to it to account for accessibility and the requirements of the app where you see fit.
+
 
 ## Criteria for Assessment 📝
 
@@ -76,8 +81,6 @@ This design is a starting point, please add to it to account for accessibility a
 
 REST: https://swapi.dev/
 Alternative: https://www.swapi.tech/
-
-GraphQL: https://connectr-swapi.herokuapp.com/
 
 (the service can be queried via a web UI for reference at https://graphql.org/swapi-graphql/ but the address above should be used for your app)
 

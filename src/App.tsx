@@ -7,7 +7,7 @@ import Card from "./components/Card"
   Below is an potential starter to your app.
   Please feel free to remove any components, code, libraries in this boilerplate if it doesn't work with your solution.
 
-  We use 'styled-components' at Connectr but please feel free to use whatever styling library or conventions you are more comfortable with.
+  We use 'emotion' at Connectr but please feel free to use whatever styling library or conventions you are more comfortable with.
 
   Below is the criteria we will be looking at so please keep them in mind when implementing your solution.
 
